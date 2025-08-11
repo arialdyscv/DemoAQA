@@ -1,0 +1,23 @@
+{
+    "compilerOptions": {
+      "target": "ESNext",
+      "module": "CommonJS",
+      "allowJs": true,
+      "strict": true,
+      "esModuleInterop": true,
+      "skipLibCheck": true,
+      "forceConsistentCasingInFileNames": true,
+      "outDir": "./dist",
+
+      "typeRoots": [
+        "./node_modules/@types",
+        "tests/utils/env.d.ts"
+      ],
+      "resolveJsonModule": true
+    },
+    "include": [
+      "tests/features/step-definitios/*.ts",
+      "tests/features/",
+      "tests/utils/wrapper"
+,     "tests/features/step-definitions"    ]
+  }
